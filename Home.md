@@ -18,3 +18,4 @@ Minggu kelima-ketujuh:
 ![5129b8ccab244b63b769195b211cc2f5](https://user-images.githubusercontent.com/83174959/120111647-f8e8d700-c19c-11eb-8e85-8896ec2a1665.png)
 
 * Tampilan halaman
+![5129b8ccab244b63b769195b211cc2f5 (1)](https://user-images.githubusercontent.com/83174959/120111655-00a87b80-c19d-11eb-9ff1-46be54d951ac.png)
